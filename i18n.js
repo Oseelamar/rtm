@@ -186,7 +186,7 @@
     // locations + footer
     'Six offices across Southern and Central California.': 'Seis oficinas en el sur y el centro de California.',
     'Headquarters': 'Oficina principal',
-    'Talk with us tonight': 'Hable con nosotros hoy mismo',
+    'Talk with us today': 'Hable con nosotros hoy mismo',
     'Firm': 'La firma',
     'About RTM Law': 'Sobre RTM Law',
     'Testimonials': 'Testimonios',
